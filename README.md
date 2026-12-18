@@ -1,25 +1,31 @@
-## Hi I'm Gabriel Guimarães, C.E.O from NetLife and passionate about web language
-<div align="center">
-  <a href="https://github.com/Gabrielcj">
-</div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Gabrielcj&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabrielcj&layout=compact&langs_count=7&theme=dracula"/>
-  <div style="display: inline_block"><br>
-  <img align="center" alt="GG-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="GG-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="GG-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="GG-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="GG-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="GG-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="GG-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="GG-github" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
-  <img align="center" alt="GG-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"> 
-</div>
+# Gabriel de Guimarães e Sousa
 
-  ##
-  
-  <div> 
-  
-  <a href="https://instagram.com/gabriel_cj" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:gabrielsousacj@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-</div>
+**Software Architect · Full-Stack Engineer · Applied AI & SaaS**
+
+I am a hands-on software engineer and founder of NetLife, based in Goiânia, Brazil. I design, build and operate software from architecture and data modelling through deployment and production support. My focus is practical AI: integrating agents into real business workflows with reliable backend validations, tenant separation and human oversight.
+
+## Selected production work
+
+- **CarBoss & Boris** — multi-tenant SaaS for automotive detailing, with scheduling, quotes, CRM and finance. Boris is a WhatsApp-based AI agent that connects customer interactions to business operations.
+- **Clivii** — customer onboarding, CRM and workflow automation, with emphasis on reliable integrations and preventing duplicate operations.
+- **Clivii Studio** — AI-assisted video production, with asynchronous generation, narration, rendering and human review.
+- **Operação Caixa Rápido** — CRM and commercial workflow orchestration.
+
+The production repositories are private to protect business intellectual property and customer information. My public code examples below and my contribution history provide additional context.
+
+## Technical focus
+
+- **Languages and development:** TypeScript, JavaScript, Node.js, Express, React, Next.js
+- **Data and integrations:** PostgreSQL, SQL, Prisma, REST APIs, webhooks, asynchronous workflows
+- **AI engineering:** LLM tool integration, workflow orchestration, backend validation and human oversight
+- **Infrastructure:** Docker, Linux, Nginx, VPS, EasyPanel, Git
+
+## Public repositories
+
+- [Registradora](https://github.com/Gabrielcj/Registradora) — Java project
+- [Car Simulator](https://github.com/Gabrielcj/Car-Simulator) — Jupyter Notebook project
+- [SUV](https://github.com/Gabrielcj/SUV) — web development project
+
+**Education:** B.Sc. in Information Systems, Federal Institute of Goiás (IFG), Brazil.
+
+[LinkedIn](https://br.linkedin.com/in/gabriel-guimar%C3%A3es-a33874112) · [NetLife](https://devnetlife.com) · [Email](mailto:gabrielsousacj@gmail.com)
